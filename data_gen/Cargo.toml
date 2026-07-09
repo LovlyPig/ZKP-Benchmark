@@ -1,0 +1,14 @@
+[package]
+name = "zk_data_gen"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ark-ff = "0.4.0"
+ark-ec = "0.4.0"
+ark-bls12-381 = "0.4.0"
+ark-poly = "0.4.0"
+ark-std = "0.4.0"
+clap = { version = "4.4", features = ["derive"] }
+rand = "0.8"
+indicatif = "0.17" # 用于显示生成进度条，数据量大时非常必要

@@ -1,0 +1,22 @@
+[package]
+name = "bellperson_ffi"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["staticlib"]
+
+[dependencies]
+bellperson = { path = "../depends/bellperson", features = ["cuda"] }
+blstrs = { version = "0.7.0", features = ["gpu"] }
+ff = "0.13.0"
+group = "0.13.0"
+ec-gpu = "0.2.0"
+log = "0.4"
+env_logger = "0.10"
+ec-gpu-gen = "0.7.0"
+ark-ff = "0.4.0"
+ark-ec = "0.4.0"
+ark-bls12-381 = "0.4.0"
+ark-poly = "0.4.0"
+ark-std = "0.4.0"

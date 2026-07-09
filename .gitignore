@@ -1,0 +1,103 @@
+# ============================
+# 操作系统生成文件（垃圾文件）
+# ============================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ============================
+# 编辑器 / IDE 配置（个人偏好，不建议上传）
+# ============================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.iml
+*.iws
+*.ipr
+.ropeproject
+.obsidian/
+
+# ============================
+# 依赖 / 缓存目录（体积巨大）
+# ============================
+node_modules/
+vendor/
+venv/
+env/
+.venv/
+.python_env/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Java / Maven / Gradle
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+release.properties
+.gradle/
+build/
+*.class
+*.jar
+*.war
+*.ear
+
+# Go
+*.exe
+*.test
+*.mod
+*.sum
+/vendor/
+
+# ============================
+# 构建产物 / 打包文件
+# ============================
+dist/
+build/
+out/
+*.log
+*.tmp
+*.temp
+*.cache
+*.min.js
+*.min.css
+*.map
+
+# ============================
+# 敏感环境变量 / 密钥（绝对不能传！）
+# ============================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.crt
+*.p12
+secrets/
+credentials/
+*.secret
+
+# ============================
+# 项目本地临时数据
+# ============================
+uploads/
+temp/
+tmp/
+data/
+*.db
+*.sqlite3
